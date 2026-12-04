@@ -8,9 +8,11 @@ from tkinter import image_types
 
 import discord
 import random
+import os
 from discord import app_commands
 
-TOKEN = "MTU2NDY2NTc5NzY3NzI5MzU3OA.Gebk9g.JQLb3d9HFSPc3E3N44o2AAtFU264Can5P1jWXw"
+TOKEN = os.getenv("BOT_TOKEN")
+if not TOKEN: raise SystemExit("DISCORD_TOKEN is not set")
 GUILD_ID = 1564666604015460372  # Paste the numeric test server ID here.
 
 STARTING_COINS = 100
