@@ -132,4 +132,3 @@ if __name__ == "__main__":
     if TOKEN == "PASTE_BOT_TOKEN_HERE" or GUILD_ID <= 0:
         raise SystemExit("Fill in TOKEN and GUILD_ID at the top, then run again.")
     client.run(TOKEN)
-print("hello world")
